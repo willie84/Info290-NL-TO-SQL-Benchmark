@@ -41,7 +41,8 @@ only difference between them is memory.
 | `data/question_bank_review.md` | The same questions as a table for human review |
 | `data/answer_key.json`, `data/build.py` | The original 18-pair answer key and the dataset generator |
 | `n8n/` | The agent's instructions and the webhook workflow to import |
-| `results/` | Run outputs (not committed) |
+| `results/` | Scratch run outputs (not committed) |
+| `runs/` | Completed runs kept for the record, each with a summary |
 
 ## Requirements
 
@@ -149,6 +150,14 @@ The summary printed at the end reports:
 
 Outcomes per question are `correct`, `wrong_answer`, `stale_answer`, `query_error`,
 `cannot_answer` and `agent_failure` (the agent could not be reached).
+
+## Recorded runs
+
+| Run | Agent model | Summary |
+|---|---|---|
+| [2026-11-30](runs/2026-11-30_claude-sonnet-5-5/README.md) | `claude-sonnet-5-5` | Baseline 124/183, notebook 152, version-aware 154, upper bound 183 before feedback. After feedback on held-out questions: notebook 139/142, version-aware 128/142. |
+
+To record a run of your own, pass `--out-dir runs/DATE_MODEL` and add a summary.
 
 ## The question bank
 
