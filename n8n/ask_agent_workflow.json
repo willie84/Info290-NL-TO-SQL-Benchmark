@@ -1,0 +1,44 @@
+{
+  "name": "NL2SQL - Ask agent (fresh session)",
+  "nodes": [
+    {
+      "parameters": { "httpMethod": "POST", "path": "nl2sql-ask", "responseMode": "responseNode", "options": {} },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [0, 0],
+      "name": "Ask (webhook)"
+    },
+    {
+      "parameters": {
+        "agentSource": "referenced",
+        "agentId": { "__rl": true, "mode": "id", "value": "REPLACE_WITH_YOUR_NL_TO_SQL_AGENT_ID" },
+        "message": "={{ $json.body.message }}",
+        "advanced": {
+          "enableStreaming": false,
+          "session": { "session": { "sessionIdType": "customKey", "sessionKey": "={{ $json.body.session_id }}" } }
+        }
+      },
+      "type": "n8n-nodes-base.messageAnAgent",
+      "typeVersion": 3.1,
+      "position": [260, 0],
+      "name": "Message NL-TO-SQL"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ text: $json.text, usage: $json.usage, finishReason: $json.finishReason, session: $json.session }) }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [520, 0],
+      "name": "Reply"
+    }
+  ],
+  "connections": {
+    "Ask (webhook)": { "main": [[{ "node": "Message NL-TO-SQL", "type": "main", "index": 0 }]] },
+    "Message NL-TO-SQL": { "main": [[{ "node": "Reply", "type": "main", "index": 0 }]] }
+  },
+  "pinData": {},
+  "meta": {}
+}

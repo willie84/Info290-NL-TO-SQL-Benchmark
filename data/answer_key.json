@@ -1,0 +1,252 @@
+[
+  {
+    "version": 1,
+    "id": "active",
+    "question": "How many customers are active?",
+    "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25'",
+    "expected_rows": [
+      [
+        16
+      ]
+    ]
+  },
+  {
+    "version": 1,
+    "id": "active_region",
+    "question": "How many active customers are in each region?",
+    "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id)\n        FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25'\n        GROUP BY c.region ORDER BY c.region",
+    "expected_rows": [
+      [
+        "East",
+        4
+      ],
+      [
+        "North",
+        4
+      ],
+      [
+        "South",
+        4
+      ],
+      [
+        "West",
+        4
+      ]
+    ]
+  },
+  {
+    "version": 1,
+    "id": "never_ordered",
+    "question": "How many customers have never placed an order?",
+    "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS\n        (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+    "expected_rows": [
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "version": 1,
+    "id": "gross_completed",
+    "question": "What is the total original value of completed orders in cents?",
+    "sql": "SELECT SUM(amount) FROM orders WHERE status = 'completed'",
+    "expected_rows": [
+      [
+        96800
+      ]
+    ]
+  },
+  {
+    "version": 2,
+    "id": "active",
+    "question": "How many customers are active?",
+    "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+    "expected_rows": [
+      [
+        8
+      ]
+    ]
+  },
+  {
+    "version": 2,
+    "id": "active_region",
+    "question": "How many active customers are in each region?",
+    "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id)\n        FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'\n        GROUP BY c.region ORDER BY c.region",
+    "expected_rows": [
+      [
+        "East",
+        2
+      ],
+      [
+        "North",
+        2
+      ],
+      [
+        "South",
+        2
+      ],
+      [
+        "West",
+        2
+      ]
+    ]
+  },
+  {
+    "version": 2,
+    "id": "never_ordered",
+    "question": "How many customers have never placed an order?",
+    "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS\n        (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+    "expected_rows": [
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "version": 2,
+    "id": "gross_completed",
+    "question": "What is the total original value of completed orders in cents?",
+    "sql": "SELECT SUM(amount) FROM orders WHERE status = 'completed'",
+    "expected_rows": [
+      [
+        96800
+      ]
+    ]
+  },
+  {
+    "version": 3,
+    "id": "active",
+    "question": "How many customers are active?",
+    "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+    "expected_rows": [
+      [
+        8
+      ]
+    ]
+  },
+  {
+    "version": 3,
+    "id": "active_region",
+    "question": "How many active customers are in each region?",
+    "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id)\n        FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'\n        GROUP BY c.region ORDER BY c.region",
+    "expected_rows": [
+      [
+        "East",
+        2
+      ],
+      [
+        "North",
+        2
+      ],
+      [
+        "South",
+        2
+      ],
+      [
+        "West",
+        2
+      ]
+    ]
+  },
+  {
+    "version": 3,
+    "id": "never_ordered",
+    "question": "How many customers have never placed an order?",
+    "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS\n        (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+    "expected_rows": [
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "version": 3,
+    "id": "gross_completed",
+    "question": "What is the total original value of completed orders in cents?",
+    "sql": "SELECT SUM(order_total) FROM orders WHERE status = 'completed'",
+    "expected_rows": [
+      [
+        96800
+      ]
+    ]
+  },
+  {
+    "version": 4,
+    "id": "active",
+    "question": "How many customers are active?",
+    "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+    "expected_rows": [
+      [
+        8
+      ]
+    ]
+  },
+  {
+    "version": 4,
+    "id": "active_region",
+    "question": "How many active customers are in each region?",
+    "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id)\n        FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed'\n      AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'\n        GROUP BY c.region ORDER BY c.region",
+    "expected_rows": [
+      [
+        "East",
+        2
+      ],
+      [
+        "North",
+        2
+      ],
+      [
+        "South",
+        2
+      ],
+      [
+        "West",
+        2
+      ]
+    ]
+  },
+  {
+    "version": 4,
+    "id": "never_ordered",
+    "question": "How many customers have never placed an order?",
+    "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS\n        (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+    "expected_rows": [
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "version": 4,
+    "id": "gross_completed",
+    "question": "What is the total original value of completed orders in cents?",
+    "sql": "SELECT SUM(order_total) FROM orders WHERE status = 'completed'",
+    "expected_rows": [
+      [
+        96800
+      ]
+    ]
+  },
+  {
+    "version": 4,
+    "id": "partial_orders",
+    "question": "How many orders are partially refunded?",
+    "sql": "SELECT COUNT(*) FROM orders WHERE status = 'partially_refunded'",
+    "expected_rows": [
+      [
+        3
+      ]
+    ]
+  },
+  {
+    "version": 4,
+    "id": "partial_customers",
+    "question": "How many distinct customers have a partially refunded order?",
+    "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status = 'partially_refunded'",
+    "expected_rows": [
+      [
+        2
+      ]
+    ]
+  }
+]

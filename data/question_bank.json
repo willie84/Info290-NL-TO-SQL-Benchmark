@@ -1,0 +1,3667 @@
+[
+ {
+  "version": 1,
+  "id": "n_customers",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are there?",
+  "sql": "SELECT COUNT(*) FROM customers",
+  "expected_rows": [
+   [
+    32
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "n_customers",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are there?",
+  "sql": "SELECT COUNT(*) FROM customers",
+  "expected_rows": [
+   [
+    32
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "n_customers",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are there?",
+  "sql": "SELECT COUNT(*) FROM customers",
+  "expected_rows": [
+   [
+    32
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "n_customers",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are there?",
+  "sql": "SELECT COUNT(*) FROM customers",
+  "expected_rows": [
+   [
+    32
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "n_customers_west",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in the West region?",
+  "sql": "SELECT COUNT(*) FROM customers WHERE region = 'West'",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "n_customers_west",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in the West region?",
+  "sql": "SELECT COUNT(*) FROM customers WHERE region = 'West'",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "n_customers_west",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in the West region?",
+  "sql": "SELECT COUNT(*) FROM customers WHERE region = 'West'",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "n_customers_west",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in the West region?",
+  "sql": "SELECT COUNT(*) FROM customers WHERE region = 'West'",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "n_orders_canceled",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were canceled?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status = 'canceled'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "n_orders_canceled",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were canceled?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status = 'canceled'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "n_orders_canceled",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were canceled?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status = 'canceled'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "n_orders_canceled",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were canceled?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status = 'canceled'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "orders_on_reporting_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed on the reporting date?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_date = '2026-11-25'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "orders_on_reporting_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed on the reporting date?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_date = '2026-11-25'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "orders_on_reporting_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed on the reporting date?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_date = '2026-11-25'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "orders_on_reporting_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed on the reporting date?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_date = '2026-11-25'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "earliest_order_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "What is the earliest order date?",
+  "sql": "SELECT MIN(order_date) FROM orders",
+  "expected_rows": [
+   [
+    "2026-08-27"
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "earliest_order_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "What is the earliest order date?",
+  "sql": "SELECT MIN(order_date) FROM orders",
+  "expected_rows": [
+   [
+    "2026-08-27"
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "earliest_order_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "What is the earliest order date?",
+  "sql": "SELECT MIN(order_date) FROM orders",
+  "expected_rows": [
+   [
+    "2026-08-27"
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "earliest_order_date",
+  "level": 1,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "What is the earliest order date?",
+  "sql": "SELECT MIN(order_date) FROM orders",
+  "expected_rows": [
+   [
+    "2026-08-27"
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "gross_completed",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total original value of completed orders in cents?",
+  "sql": "SELECT SUM(amount) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    96800
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "gross_completed",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total original value of completed orders in cents?",
+  "sql": "SELECT SUM(amount) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    96800
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "gross_completed",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total original value of completed orders in cents?",
+  "sql": "SELECT SUM(order_total) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    96800
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "gross_completed",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total original value of completed orders in cents?",
+  "sql": "SELECT SUM(order_total) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    96800
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "max_order_value",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the largest order value in cents?",
+  "sql": "SELECT MAX(amount) FROM orders",
+  "expected_rows": [
+   [
+    8700
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "max_order_value",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the largest order value in cents?",
+  "sql": "SELECT MAX(amount) FROM orders",
+  "expected_rows": [
+   [
+    8700
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "max_order_value",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the largest order value in cents?",
+  "sql": "SELECT MAX(order_total) FROM orders",
+  "expected_rows": [
+   [
+    8700
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "max_order_value",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the largest order value in cents?",
+  "sql": "SELECT MAX(order_total) FROM orders",
+  "expected_rows": [
+   [
+    8700
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "n_orders_over_5000",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above 5000 cents?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE amount > 5000",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "n_orders_over_5000",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above 5000 cents?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE amount > 5000",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "n_orders_over_5000",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above 5000 cents?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_total > 5000",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "n_orders_over_5000",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above 5000 cents?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_total > 5000",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "total_all_orders",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of all orders, regardless of status?",
+  "sql": "SELECT SUM(amount) FROM orders",
+  "expected_rows": [
+   [
+    160000
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "total_all_orders",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of all orders, regardless of status?",
+  "sql": "SELECT SUM(amount) FROM orders",
+  "expected_rows": [
+   [
+    160000
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "total_all_orders",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of all orders, regardless of status?",
+  "sql": "SELECT SUM(order_total) FROM orders",
+  "expected_rows": [
+   [
+    160000
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "total_all_orders",
+  "level": 1,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of all orders, regardless of status?",
+  "sql": "SELECT SUM(order_total) FROM orders",
+  "expected_rows": [
+   [
+    168600
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "any_refund_orders",
+  "level": 1,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders had any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "any_refund_orders",
+  "level": 1,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders had any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "any_refund_orders",
+  "level": 1,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders had any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "any_refund_orders",
+  "level": 1,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders had any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status IN ('refunded', 'partially_refunded')",
+  "expected_rows": [
+   [
+    7
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "partial_orders",
+  "level": 1,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders are partially refunded?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status = 'partially_refunded'",
+  "expected_rows": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "partial_customers",
+  "level": 1,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many distinct customers have a partially refunded order?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status = 'partially_refunded'",
+  "expected_rows": [
+   [
+    2
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers are active?",
+  "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers are active?",
+  "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers are active?",
+  "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers are active?",
+  "sql": "SELECT COUNT(DISTINCT o.customer_id) FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active_east",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in the East region?",
+  "sql": "SELECT COUNT(DISTINCT c.customer_id) FROM customers c JOIN orders o ON o.customer_id = c.customer_id WHERE c.region = 'East' AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active_east",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in the East region?",
+  "sql": "SELECT COUNT(DISTINCT c.customer_id) FROM customers c JOIN orders o ON o.customer_id = c.customer_id WHERE c.region = 'East' AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    2
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active_east",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in the East region?",
+  "sql": "SELECT COUNT(DISTINCT c.customer_id) FROM customers c JOIN orders o ON o.customer_id = c.customer_id WHERE c.region = 'East' AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    2
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active_east",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in the East region?",
+  "sql": "SELECT COUNT(DISTINCT c.customer_id) FROM customers c JOIN orders o ON o.customer_id = c.customer_id WHERE c.region = 'East' AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    2
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active_ids",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "List the customer_id of every active customer. Return one column, customer_id.",
+  "sql": "SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    10
+   ],
+   [
+    11
+   ],
+   [
+    12
+   ],
+   [
+    17
+   ],
+   [
+    18
+   ],
+   [
+    19
+   ],
+   [
+    1
+   ],
+   [
+    20
+   ],
+   [
+    25
+   ],
+   [
+    26
+   ],
+   [
+    27
+   ],
+   [
+    28
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    9
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active_ids",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "List the customer_id of every active customer. Return one column, customer_id.",
+  "sql": "SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    10
+   ],
+   [
+    17
+   ],
+   [
+    18
+   ],
+   [
+    1
+   ],
+   [
+    25
+   ],
+   [
+    26
+   ],
+   [
+    2
+   ],
+   [
+    9
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active_ids",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "List the customer_id of every active customer. Return one column, customer_id.",
+  "sql": "SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    10
+   ],
+   [
+    17
+   ],
+   [
+    18
+   ],
+   [
+    1
+   ],
+   [
+    25
+   ],
+   [
+    26
+   ],
+   [
+    2
+   ],
+   [
+    9
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active_ids",
+  "level": 2,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "List the customer_id of every active customer. Return one column, customer_id.",
+  "sql": "SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25'",
+  "expected_rows": [
+   [
+    10
+   ],
+   [
+    17
+   ],
+   [
+    18
+   ],
+   [
+    1
+   ],
+   [
+    25
+   ],
+   [
+    26
+   ],
+   [
+    2
+   ],
+   [
+    9
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "customers_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in each region? Return region, then the count.",
+  "sql": "SELECT region, COUNT(*) FROM customers GROUP BY region",
+  "expected_rows": [
+   [
+    "East",
+    8
+   ],
+   [
+    "North",
+    8
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "customers_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in each region? Return region, then the count.",
+  "sql": "SELECT region, COUNT(*) FROM customers GROUP BY region",
+  "expected_rows": [
+   [
+    "East",
+    8
+   ],
+   [
+    "North",
+    8
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "customers_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in each region? Return region, then the count.",
+  "sql": "SELECT region, COUNT(*) FROM customers GROUP BY region",
+  "expected_rows": [
+   [
+    "East",
+    8
+   ],
+   [
+    "North",
+    8
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "customers_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers are in each region? Return region, then the count.",
+  "sql": "SELECT region, COUNT(*) FROM customers GROUP BY region",
+  "expected_rows": [
+   [
+    "East",
+    8
+   ],
+   [
+    "North",
+    8
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "orders_per_status",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders are there for each status? Return status, then the count.",
+  "sql": "SELECT status, COUNT(*) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    4
+   ],
+   [
+    "completed",
+    24
+   ],
+   [
+    "refunded",
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "orders_per_status",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders are there for each status? Return status, then the count.",
+  "sql": "SELECT status, COUNT(*) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    4
+   ],
+   [
+    "completed",
+    24
+   ],
+   [
+    "refunded",
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "orders_per_status",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders are there for each status? Return status, then the count.",
+  "sql": "SELECT status, COUNT(*) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    4
+   ],
+   [
+    "completed",
+    24
+   ],
+   [
+    "refunded",
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "orders_per_status",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders are there for each status? Return status, then the count.",
+  "sql": "SELECT status, COUNT(*) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    4
+   ],
+   [
+    "completed",
+    24
+   ],
+   [
+    "partially_refunded",
+    3
+   ],
+   [
+    "refunded",
+    4
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "orders_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed by customers in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    8
+   ],
+   [
+    "North",
+    8
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "orders_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed by customers in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    8
+   ],
+   [
+    "North",
+    8
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "orders_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed by customers in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    8
+   ],
+   [
+    "North",
+    8
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "orders_per_region",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many orders were placed by customers in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    10
+   ],
+   [
+    "North",
+    9
+   ],
+   [
+    "South",
+    8
+   ],
+   [
+    "West",
+    8
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "n_customers_with_orders",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many distinct customers have placed at least one order?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders",
+  "expected_rows": [
+   [
+    28
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "n_customers_with_orders",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many distinct customers have placed at least one order?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders",
+  "expected_rows": [
+   [
+    28
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "n_customers_with_orders",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many distinct customers have placed at least one order?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders",
+  "expected_rows": [
+   [
+    28
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "n_customers_with_orders",
+  "level": 2,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many distinct customers have placed at least one order?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders",
+  "expected_rows": [
+   [
+    28
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "completed_value_per_region",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total value in cents of completed orders for each region? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o.amount) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    23300
+   ],
+   [
+    "North",
+    23900
+   ],
+   [
+    "South",
+    24500
+   ],
+   [
+    "West",
+    25100
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "completed_value_per_region",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total value in cents of completed orders for each region? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o.amount) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    23300
+   ],
+   [
+    "North",
+    23900
+   ],
+   [
+    "South",
+    24500
+   ],
+   [
+    "West",
+    25100
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "completed_value_per_region",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total value in cents of completed orders for each region? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o.order_total) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    23300
+   ],
+   [
+    "North",
+    23900
+   ],
+   [
+    "South",
+    24500
+   ],
+   [
+    "West",
+    25100
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "completed_value_per_region",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "What is the total value in cents of completed orders for each region? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o.order_total) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    23300
+   ],
+   [
+    "North",
+    23900
+   ],
+   [
+    "South",
+    24500
+   ],
+   [
+    "West",
+    25100
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "avg_completed_value",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(amount)) AS INTEGER) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    4033
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "avg_completed_value",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(amount)) AS INTEGER) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    4033
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "avg_completed_value",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(order_total)) AS INTEGER) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    4033
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "avg_completed_value",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(order_total)) AS INTEGER) FROM orders WHERE status = 'completed'",
+  "expected_rows": [
+   [
+    4033
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "value_by_status",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total order value in cents for each status? Return status, then the total.",
+  "sql": "SELECT status, SUM(amount) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    29000
+   ],
+   [
+    "completed",
+    96800
+   ],
+   [
+    "refunded",
+    34200
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "value_by_status",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total order value in cents for each status? Return status, then the total.",
+  "sql": "SELECT status, SUM(amount) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    29000
+   ],
+   [
+    "completed",
+    96800
+   ],
+   [
+    "refunded",
+    34200
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "value_by_status",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total order value in cents for each status? Return status, then the total.",
+  "sql": "SELECT status, SUM(order_total) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    29000
+   ],
+   [
+    "completed",
+    96800
+   ],
+   [
+    "refunded",
+    34200
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "value_by_status",
+  "level": 2,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total order value in cents for each status? Return status, then the total.",
+  "sql": "SELECT status, SUM(order_total) FROM orders GROUP BY status",
+  "expected_rows": [
+   [
+    "canceled",
+    29000
+   ],
+   [
+    "completed",
+    96800
+   ],
+   [
+    "partially_refunded",
+    8600
+   ],
+   [
+    "refunded",
+    34200
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "customers_any_refund",
+  "level": 2,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many distinct customers have an order with any kind of refund?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "customers_any_refund",
+  "level": 2,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many distinct customers have an order with any kind of refund?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "customers_any_refund",
+  "level": 2,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many distinct customers have an order with any kind of refund?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "customers_any_refund",
+  "level": 2,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many distinct customers have an order with any kind of refund?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE status IN ('refunded', 'partially_refunded')",
+  "expected_rows": [
+   [
+    5
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "partial_value",
+  "level": 2,
+  "topics": [
+   "status",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of partially refunded orders?",
+  "sql": "SELECT SUM(order_total) FROM orders WHERE status = 'partially_refunded'",
+  "expected_rows": [
+   [
+    8600
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active_region",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    4
+   ],
+   [
+    "North",
+    4
+   ],
+   [
+    "South",
+    4
+   ],
+   [
+    "West",
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active_region",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    2
+   ],
+   [
+    "North",
+    2
+   ],
+   [
+    "South",
+    2
+   ],
+   [
+    "West",
+    2
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active_region",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    2
+   ],
+   [
+    "North",
+    2
+   ],
+   [
+    "South",
+    2
+   ],
+   [
+    "West",
+    2
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active_region",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many active customers are in each region? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(DISTINCT o.customer_id) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    2
+   ],
+   [
+    "North",
+    2
+   ],
+   [
+    "South",
+    2
+   ],
+   [
+    "West",
+    2
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "inactive_count",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many customers are not active?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "inactive_count",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many customers are not active?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    24
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "inactive_count",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many customers are not active?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    24
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "inactive_count",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many customers are not active?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    24
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "lapsed_customers",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers have at least one completed order but are not active?",
+  "sql": "SELECT COUNT(DISTINCT o2.customer_id) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "lapsed_customers",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers have at least one completed order but are not active?",
+  "sql": "SELECT COUNT(DISTINCT o2.customer_id) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "lapsed_customers",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers have at least one completed order but are not active?",
+  "sql": "SELECT COUNT(DISTINCT o2.customer_id) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "lapsed_customers",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many customers have at least one completed order but are not active?",
+  "sql": "SELECT COUNT(DISTINCT o2.customer_id) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id NOT IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "orders_by_active",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many orders in total, of any status, were placed by active customers?",
+  "sql": "SELECT COUNT(*) FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    20
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "orders_by_active",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many orders in total, of any status, were placed by active customers?",
+  "sql": "SELECT COUNT(*) FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "orders_by_active",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many orders in total, of any status, were placed by active customers?",
+  "sql": "SELECT COUNT(*) FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "orders_by_active",
+  "level": 3,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "How many orders in total, of any status, were placed by active customers?",
+  "sql": "SELECT COUNT(*) FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "never_ordered",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have never placed an order?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "never_ordered",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have never placed an order?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "never_ordered",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have never placed an order?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "never_ordered",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have never placed an order?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "repeat_customers",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have placed more than one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING COUNT(*) > 1)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "repeat_customers",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have placed more than one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING COUNT(*) > 1)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "repeat_customers",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have placed more than one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING COUNT(*) > 1)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "repeat_customers",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers have placed more than one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING COUNT(*) > 1)",
+  "expected_rows": [
+   [
+    6
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "no_completed",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many customers have placed at least one order but have no completed orders?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE customer_id NOT IN (SELECT customer_id FROM orders WHERE status = 'completed')",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "no_completed",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many customers have placed at least one order but have no completed orders?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE customer_id NOT IN (SELECT customer_id FROM orders WHERE status = 'completed')",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "no_completed",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many customers have placed at least one order but have no completed orders?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE customer_id NOT IN (SELECT customer_id FROM orders WHERE status = 'completed')",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "no_completed",
+  "level": 3,
+  "topics": [
+   "none"
+  ],
+  "role": "feedback",
+  "question": "How many customers have placed at least one order but have no completed orders?",
+  "sql": "SELECT COUNT(DISTINCT customer_id) FROM orders WHERE customer_id NOT IN (SELECT customer_id FROM orders WHERE status = 'completed')",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "big_spenders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "Which customers have a total completed order value above 6000 cents? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders WHERE status = 'completed' GROUP BY customer_id HAVING SUM(amount) > 6000",
+  "expected_rows": [
+   [
+    13
+   ],
+   [
+    21
+   ],
+   [
+    29
+   ],
+   [
+    5
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "big_spenders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "Which customers have a total completed order value above 6000 cents? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders WHERE status = 'completed' GROUP BY customer_id HAVING SUM(amount) > 6000",
+  "expected_rows": [
+   [
+    13
+   ],
+   [
+    21
+   ],
+   [
+    29
+   ],
+   [
+    5
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "big_spenders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "Which customers have a total completed order value above 6000 cents? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders WHERE status = 'completed' GROUP BY customer_id HAVING SUM(order_total) > 6000",
+  "expected_rows": [
+   [
+    13
+   ],
+   [
+    21
+   ],
+   [
+    29
+   ],
+   [
+    5
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "big_spenders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "feedback",
+  "question": "Which customers have a total completed order value above 6000 cents? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders WHERE status = 'completed' GROUP BY customer_id HAVING SUM(order_total) > 6000",
+  "expected_rows": [
+   [
+    13
+   ],
+   [
+    21
+   ],
+   [
+    29
+   ],
+   [
+    5
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "above_avg_orders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above the average value of all orders?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE amount > (SELECT AVG(amount) FROM orders)",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "above_avg_orders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above the average value of all orders?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE amount > (SELECT AVG(amount) FROM orders)",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "above_avg_orders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above the average value of all orders?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_total > (SELECT AVG(order_total) FROM orders)",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "above_avg_orders",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "How many orders have a value above the average value of all orders?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE order_total > (SELECT AVG(order_total) FROM orders)",
+  "expected_rows": [
+   [
+    16
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "region_top_value",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which region has the highest total value of completed orders? Return the region.",
+  "sql": "SELECT c.region FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region ORDER BY SUM(o.amount) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    "West"
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "region_top_value",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which region has the highest total value of completed orders? Return the region.",
+  "sql": "SELECT c.region FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region ORDER BY SUM(o.amount) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    "West"
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "region_top_value",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which region has the highest total value of completed orders? Return the region.",
+  "sql": "SELECT c.region FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region ORDER BY SUM(o.order_total) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    "West"
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "region_top_value",
+  "level": 3,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which region has the highest total value of completed orders? Return the region.",
+  "sql": "SELECT c.region FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region ORDER BY SUM(o.order_total) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    "West"
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "refund_any_value",
+  "level": 3,
+  "topics": [
+   "status",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of orders that had any kind of refund?",
+  "sql": "SELECT SUM(amount) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    34200
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "refund_any_value",
+  "level": 3,
+  "topics": [
+   "status",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of orders that had any kind of refund?",
+  "sql": "SELECT SUM(amount) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    34200
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "refund_any_value",
+  "level": 3,
+  "topics": [
+   "status",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of orders that had any kind of refund?",
+  "sql": "SELECT SUM(order_total) FROM orders WHERE status IN ('refunded')",
+  "expected_rows": [
+   [
+    34200
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "refund_any_value",
+  "level": 3,
+  "topics": [
+   "status",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the total value in cents of orders that had any kind of refund?",
+  "sql": "SELECT SUM(order_total) FROM orders WHERE status IN ('refunded', 'partially_refunded')",
+  "expected_rows": [
+   [
+    42800
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "kept_orders",
+  "level": 3,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders were neither canceled nor refunded in any way?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status <> 'canceled' AND status NOT IN ('refunded')",
+  "expected_rows": [
+   [
+    24
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "kept_orders",
+  "level": 3,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders were neither canceled nor refunded in any way?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status <> 'canceled' AND status NOT IN ('refunded')",
+  "expected_rows": [
+   [
+    24
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "kept_orders",
+  "level": 3,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders were neither canceled nor refunded in any way?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status <> 'canceled' AND status NOT IN ('refunded')",
+  "expected_rows": [
+   [
+    24
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "kept_orders",
+  "level": 3,
+  "topics": [
+   "status"
+  ],
+  "role": "feedback",
+  "question": "How many orders were neither canceled nor refunded in any way?",
+  "sql": "SELECT COUNT(*) FROM orders WHERE status <> 'canceled' AND status NOT IN ('refunded', 'partially_refunded')",
+  "expected_rows": [
+   [
+    24
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active_value_region",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the total value in cents of completed orders placed by active customers? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o2.amount) FROM orders o2 JOIN customers c ON c.customer_id = o2.customer_id WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    16400
+   ],
+   [
+    "North",
+    16900
+   ],
+   [
+    "South",
+    17400
+   ],
+   [
+    "West",
+    17900
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active_value_region",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the total value in cents of completed orders placed by active customers? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o2.amount) FROM orders o2 JOIN customers c ON c.customer_id = o2.customer_id WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    6200
+   ],
+   [
+    "North",
+    6500
+   ],
+   [
+    "South",
+    6800
+   ],
+   [
+    "West",
+    7100
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active_value_region",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the total value in cents of completed orders placed by active customers? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o2.order_total) FROM orders o2 JOIN customers c ON c.customer_id = o2.customer_id WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    6200
+   ],
+   [
+    "North",
+    6500
+   ],
+   [
+    "South",
+    6800
+   ],
+   [
+    "West",
+    7100
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active_value_region",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the total value in cents of completed orders placed by active customers? Return region, then the total.",
+  "sql": "SELECT c.region, SUM(o2.order_total) FROM orders o2 JOIN customers c ON c.customer_id = o2.customer_id WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    6200
+   ],
+   [
+    "North",
+    6500
+   ],
+   [
+    "South",
+    6800
+   ],
+   [
+    "West",
+    7100
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active_share_region",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "What percentage of each region's customers are active? Return region, then the percentage as a whole number.",
+  "sql": "SELECT c.region, CAST(ROUND(100.0 * COUNT(DISTINCT o.customer_id) / COUNT(DISTINCT c.customer_id)) AS INTEGER) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    50
+   ],
+   [
+    "North",
+    50
+   ],
+   [
+    "South",
+    50
+   ],
+   [
+    "West",
+    50
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active_share_region",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "What percentage of each region's customers are active? Return region, then the percentage as a whole number.",
+  "sql": "SELECT c.region, CAST(ROUND(100.0 * COUNT(DISTINCT o.customer_id) / COUNT(DISTINCT c.customer_id)) AS INTEGER) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    25
+   ],
+   [
+    "North",
+    25
+   ],
+   [
+    "South",
+    25
+   ],
+   [
+    "West",
+    25
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active_share_region",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "What percentage of each region's customers are active? Return region, then the percentage as a whole number.",
+  "sql": "SELECT c.region, CAST(ROUND(100.0 * COUNT(DISTINCT o.customer_id) / COUNT(DISTINCT c.customer_id)) AS INTEGER) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    25
+   ],
+   [
+    "North",
+    25
+   ],
+   [
+    "South",
+    25
+   ],
+   [
+    "West",
+    25
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active_share_region",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "held_out",
+  "question": "What percentage of each region's customers are active? Return region, then the percentage as a whole number.",
+  "sql": "SELECT c.region, CAST(ROUND(100.0 * COUNT(DISTINCT o.customer_id) / COUNT(DISTINCT c.customer_id)) AS INTEGER) FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id AND o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    25
+   ],
+   [
+    "North",
+    25
+   ],
+   [
+    "South",
+    25
+   ],
+   [
+    "West",
+    25
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "top_active_spender",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Among active customers, which one has the highest total value of completed orders? Return the customer_id.",
+  "sql": "SELECT o2.customer_id FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25') GROUP BY o2.customer_id ORDER BY SUM(o2.amount) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    28
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "top_active_spender",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Among active customers, which one has the highest total value of completed orders? Return the customer_id.",
+  "sql": "SELECT o2.customer_id FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY o2.customer_id ORDER BY SUM(o2.amount) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    25
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "top_active_spender",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Among active customers, which one has the highest total value of completed orders? Return the customer_id.",
+  "sql": "SELECT o2.customer_id FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY o2.customer_id ORDER BY SUM(o2.order_total) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    25
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "top_active_spender",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Among active customers, which one has the highest total value of completed orders? Return the customer_id.",
+  "sql": "SELECT o2.customer_id FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY o2.customer_id ORDER BY SUM(o2.order_total) DESC LIMIT 1",
+  "expected_rows": [
+   [
+    25
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "avg_value_active",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders placed by active customers, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(o2.amount)) AS INTEGER) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    3430
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "avg_value_active",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders placed by active customers, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(o2.amount)) AS INTEGER) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    2217
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "avg_value_active",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders placed by active customers, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(o2.order_total)) AS INTEGER) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    2217
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "avg_value_active",
+  "level": 4,
+  "topics": [
+   "active",
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What is the average value in cents of completed orders placed by active customers, rounded to the nearest whole number?",
+  "sql": "SELECT CAST(ROUND(AVG(o2.order_total)) AS INTEGER) FROM orders o2 WHERE o2.status = 'completed' AND o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25')",
+  "expected_rows": [
+   [
+    2217
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active_single_order",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many active customers have placed exactly one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT o2.customer_id FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25') GROUP BY o2.customer_id HAVING COUNT(*) = 1)",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active_single_order",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many active customers have placed exactly one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT o2.customer_id FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY o2.customer_id HAVING COUNT(*) = 1)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active_single_order",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many active customers have placed exactly one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT o2.customer_id FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY o2.customer_id HAVING COUNT(*) = 1)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active_single_order",
+  "level": 4,
+  "topics": [
+   "active"
+  ],
+  "role": "feedback",
+  "question": "How many active customers have placed exactly one order?",
+  "sql": "SELECT COUNT(*) FROM (SELECT o2.customer_id FROM orders o2 WHERE o2.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') GROUP BY o2.customer_id HAVING COUNT(*) = 1)",
+  "expected_rows": [
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "active_or_refund",
+  "level": 4,
+  "topics": [
+   "active",
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many customers are active or have an order with any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-89 days') AND '2026-11-25') OR c.customer_id IN (SELECT customer_id FROM orders WHERE status IN ('refunded'))",
+  "expected_rows": [
+   [
+    20
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "active_or_refund",
+  "level": 4,
+  "topics": [
+   "active",
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many customers are active or have an order with any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') OR c.customer_id IN (SELECT customer_id FROM orders WHERE status IN ('refunded'))",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "active_or_refund",
+  "level": 4,
+  "topics": [
+   "active",
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many customers are active or have an order with any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') OR c.customer_id IN (SELECT customer_id FROM orders WHERE status IN ('refunded'))",
+  "expected_rows": [
+   [
+    12
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "active_or_refund",
+  "level": 4,
+  "topics": [
+   "active",
+   "status"
+  ],
+  "role": "held_out",
+  "question": "How many customers are active or have an order with any kind of refund?",
+  "sql": "SELECT COUNT(*) FROM customers c WHERE c.customer_id IN (SELECT DISTINCT o.customer_id FROM orders o WHERE o.status = 'completed' AND o.order_date BETWEEN date('2026-11-25', '-29 days') AND '2026-11-25') OR c.customer_id IN (SELECT customer_id FROM orders WHERE status IN ('refunded', 'partially_refunded'))",
+  "expected_rows": [
+   [
+    13
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "top3_total_value",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which three customers have the highest total order value across all their orders, of any status? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders GROUP BY customer_id ORDER BY SUM(amount) DESC LIMIT 3",
+  "expected_rows": [
+   [
+    15
+   ],
+   [
+    23
+   ],
+   [
+    31
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "top3_total_value",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which three customers have the highest total order value across all their orders, of any status? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders GROUP BY customer_id ORDER BY SUM(amount) DESC LIMIT 3",
+  "expected_rows": [
+   [
+    15
+   ],
+   [
+    23
+   ],
+   [
+    31
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "top3_total_value",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which three customers have the highest total order value across all their orders, of any status? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders GROUP BY customer_id ORDER BY SUM(order_total) DESC LIMIT 3",
+  "expected_rows": [
+   [
+    15
+   ],
+   [
+    23
+   ],
+   [
+    31
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "top3_total_value",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "Which three customers have the highest total order value across all their orders, of any status? Return one column, customer_id.",
+  "sql": "SELECT customer_id FROM orders GROUP BY customer_id ORDER BY SUM(order_total) DESC LIMIT 3",
+  "expected_rows": [
+   [
+    15
+   ],
+   [
+    31
+   ],
+   [
+    6
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "completed_share",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What percentage of the total value of all orders comes from completed orders? Return a whole number.",
+  "sql": "SELECT CAST(ROUND(100.0 * SUM(CASE WHEN status = 'completed' THEN amount ELSE 0 END) / SUM(amount)) AS INTEGER) FROM orders",
+  "expected_rows": [
+   [
+    61
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "completed_share",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What percentage of the total value of all orders comes from completed orders? Return a whole number.",
+  "sql": "SELECT CAST(ROUND(100.0 * SUM(CASE WHEN status = 'completed' THEN amount ELSE 0 END) / SUM(amount)) AS INTEGER) FROM orders",
+  "expected_rows": [
+   [
+    61
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "completed_share",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What percentage of the total value of all orders comes from completed orders? Return a whole number.",
+  "sql": "SELECT CAST(ROUND(100.0 * SUM(CASE WHEN status = 'completed' THEN order_total ELSE 0 END) / SUM(order_total)) AS INTEGER) FROM orders",
+  "expected_rows": [
+   [
+    61
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "completed_share",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "What percentage of the total value of all orders comes from completed orders? Return a whole number.",
+  "sql": "SELECT CAST(ROUND(100.0 * SUM(CASE WHEN status = 'completed' THEN order_total ELSE 0 END) / SUM(order_total)) AS INTEGER) FROM orders",
+  "expected_rows": [
+   [
+    57
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "region_value_spread",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the difference in cents between the largest and the smallest completed order? Return region, then the difference.",
+  "sql": "SELECT c.region, MAX(o.amount) - MIN(o.amount) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    5700
+   ],
+   [
+    "North",
+    5700
+   ],
+   [
+    "South",
+    5700
+   ],
+   [
+    "West",
+    5700
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "region_value_spread",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the difference in cents between the largest and the smallest completed order? Return region, then the difference.",
+  "sql": "SELECT c.region, MAX(o.amount) - MIN(o.amount) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    5700
+   ],
+   [
+    "North",
+    5700
+   ],
+   [
+    "South",
+    5700
+   ],
+   [
+    "West",
+    5700
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "region_value_spread",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the difference in cents between the largest and the smallest completed order? Return region, then the difference.",
+  "sql": "SELECT c.region, MAX(o.order_total) - MIN(o.order_total) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    5700
+   ],
+   [
+    "North",
+    5700
+   ],
+   [
+    "South",
+    5700
+   ],
+   [
+    "West",
+    5700
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "region_value_spread",
+  "level": 4,
+  "topics": [
+   "rename"
+  ],
+  "role": "held_out",
+  "question": "For each region, what is the difference in cents between the largest and the smallest completed order? Return region, then the difference.",
+  "sql": "SELECT c.region, MAX(o.order_total) - MIN(o.order_total) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status = 'completed' GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    5700
+   ],
+   [
+    "North",
+    5700
+   ],
+   [
+    "South",
+    5700
+   ],
+   [
+    "West",
+    5700
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "refund_any_per_region",
+  "level": 4,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "For each region, how many orders had any kind of refund? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status IN ('refunded') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    1
+   ],
+   [
+    "North",
+    1
+   ],
+   [
+    "South",
+    1
+   ],
+   [
+    "West",
+    1
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "refund_any_per_region",
+  "level": 4,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "For each region, how many orders had any kind of refund? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status IN ('refunded') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    1
+   ],
+   [
+    "North",
+    1
+   ],
+   [
+    "South",
+    1
+   ],
+   [
+    "West",
+    1
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "refund_any_per_region",
+  "level": 4,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "For each region, how many orders had any kind of refund? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status IN ('refunded') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    1
+   ],
+   [
+    "North",
+    1
+   ],
+   [
+    "South",
+    1
+   ],
+   [
+    "West",
+    1
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "refund_any_per_region",
+  "level": 4,
+  "topics": [
+   "status"
+  ],
+  "role": "held_out",
+  "question": "For each region, how many orders had any kind of refund? Return region, then the count.",
+  "sql": "SELECT c.region, COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.status IN ('refunded', 'partially_refunded') GROUP BY c.region",
+  "expected_rows": [
+   [
+    "East",
+    3
+   ],
+   [
+    "North",
+    2
+   ],
+   [
+    "South",
+    1
+   ],
+   [
+    "West",
+    1
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "last_order_over_30_days",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers placed their most recent order more than 30 days before the reporting date?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING MAX(order_date) < date('2026-11-25', '-30 days'))",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "last_order_over_30_days",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers placed their most recent order more than 30 days before the reporting date?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING MAX(order_date) < date('2026-11-25', '-30 days'))",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "last_order_over_30_days",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers placed their most recent order more than 30 days before the reporting date?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING MAX(order_date) < date('2026-11-25', '-30 days'))",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "last_order_over_30_days",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "How many customers placed their most recent order more than 30 days before the reporting date?",
+  "sql": "SELECT COUNT(*) FROM (SELECT customer_id FROM orders GROUP BY customer_id HAVING MAX(order_date) < date('2026-11-25', '-30 days'))",
+  "expected_rows": [
+   [
+    8
+   ]
+  ]
+ },
+ {
+  "version": 1,
+  "id": "earliest_customer_region",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "For each region, which customer placed the earliest order? Return region, then customer_id.",
+  "sql": "SELECT c.region, o.customer_id FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.order_date = (SELECT MIN(o2.order_date) FROM orders o2 JOIN customers c2 ON c2.customer_id = o2.customer_id WHERE c2.region = c.region)",
+  "expected_rows": [
+   [
+    "East",
+    5
+   ],
+   [
+    "North",
+    13
+   ],
+   [
+    "South",
+    21
+   ],
+   [
+    "West",
+    29
+   ]
+  ]
+ },
+ {
+  "version": 2,
+  "id": "earliest_customer_region",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "For each region, which customer placed the earliest order? Return region, then customer_id.",
+  "sql": "SELECT c.region, o.customer_id FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.order_date = (SELECT MIN(o2.order_date) FROM orders o2 JOIN customers c2 ON c2.customer_id = o2.customer_id WHERE c2.region = c.region)",
+  "expected_rows": [
+   [
+    "East",
+    5
+   ],
+   [
+    "North",
+    13
+   ],
+   [
+    "South",
+    21
+   ],
+   [
+    "West",
+    29
+   ]
+  ]
+ },
+ {
+  "version": 3,
+  "id": "earliest_customer_region",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "For each region, which customer placed the earliest order? Return region, then customer_id.",
+  "sql": "SELECT c.region, o.customer_id FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.order_date = (SELECT MIN(o2.order_date) FROM orders o2 JOIN customers c2 ON c2.customer_id = o2.customer_id WHERE c2.region = c.region)",
+  "expected_rows": [
+   [
+    "East",
+    5
+   ],
+   [
+    "North",
+    13
+   ],
+   [
+    "South",
+    21
+   ],
+   [
+    "West",
+    29
+   ]
+  ]
+ },
+ {
+  "version": 4,
+  "id": "earliest_customer_region",
+  "level": 4,
+  "topics": [
+   "none"
+  ],
+  "role": "held_out",
+  "question": "For each region, which customer placed the earliest order? Return region, then customer_id.",
+  "sql": "SELECT c.region, o.customer_id FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE o.order_date = (SELECT MIN(o2.order_date) FROM orders o2 JOIN customers c2 ON c2.customer_id = o2.customer_id WHERE c2.region = c.region)",
+  "expected_rows": [
+   [
+    "East",
+    5
+   ],
+   [
+    "North",
+    13
+   ],
+   [
+    "South",
+    21
+   ],
+   [
+    "West",
+    29
+   ]
+  ]
+ }
+]
