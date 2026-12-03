@@ -36,6 +36,8 @@ only difference between them is memory.
 | `query_service.py` | Read-only service that runs one `SELECT` against a database version |
 | `ask.py` | Ask the agent a question in plain English and see the SQL and the answer |
 | `build_question_bank.py` | Rebuilds and machine-checks the question bank |
+| `build_dashboard.py` | Builds the memory dashboard page from a run folder |
+| `docs/index.html` | The memory dashboard for the latest recorded run, ready for GitHub Pages |
 | `data/retail_v1.sqlite` to `retail_v4.sqlite` | The four database versions |
 | `data/question_bank.json` | 48 graded questions, 183 question-version pairs |
 | `data/question_bank_review.md` | The same questions as a table for human review |
@@ -158,6 +160,18 @@ Outcomes per question are `correct`, `wrong_answer`, `stale_answer`, `query_erro
 | [2026-11-30](runs/2026-11-30_claude-sonnet-5-5/README.md) | `claude-sonnet-5-5` | Baseline 124/183, notebook 152, version-aware 154, upper bound 183 before feedback. After feedback on held-out questions: notebook 139/142, version-aware 128/142. |
 
 To record a run of your own, pass `--out-dir runs/DATE_MODEL` and add a summary.
+
+## Memory dashboard
+
+`docs/index.html` shows what the notebook and the version-aware memory held at each database
+version: every note, which ones were sent to the agent, which were retired and the reason given.
+Open the file in a browser, or serve the `docs/` folder with GitHub Pages.
+
+To rebuild it from a run:
+
+```bash
+python3 build_dashboard.py runs/2026-11-30_claude-sonnet-5-5 --out docs/index.html
+```
 
 ## The question bank
 
